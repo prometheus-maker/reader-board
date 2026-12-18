@@ -1,0 +1,33 @@
+{
+ "pkg": "pymupdf4llm",
+ "version": "2.3",
+ "corpus": "olmocr",
+ "corpus_commit": "54a96a6fb6a2bd3b297e59869491db4d3625b711",
+ "timeout_s": 600.0,
+ "python": "3.13.18",
+ "machine": "Linux x86_64, 4 CPUs",
+ "installed": [
+  "PyYAML==6.0.5",
+  "RapidFuzz==4.0.1",
+  "attrs==26.1.0",
+  "beautifulsoup4==4.15.0",
+  "flatbuffers==26.12.11",
+  "fuzzysearch==0.8.1",
+  "networkx==3.7",
+  "numpy==2.5.5",
+  "onnxruntime==1.32.0",
+  "packaging==26.4",
+  "pip==26.2.2",
+  "protobuf==7.37.0",
+  "psutil==7.2.2",
+  "pymupdf4llm==2.3",
+  "pymupdf==2.3",
+  "pymupdf_layout==2.3",
+  "soupsieve==4.1.5",
+  "tabulate==0.10.0",
+  "typing_extensions==4.16.0"
+ ],
+ "finished": "2026-12-18T10:38:05Z",
+ "run_url": "https://github.com/prometheus-maker/reader-board/actions/runs/50277243445",
+ "engine": ""
+}
