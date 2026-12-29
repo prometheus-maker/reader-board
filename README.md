@@ -4,6 +4,8 @@
 
 Page: **https://prometheus-maker.github.io/reader-board/**
 
+Need a document converted to Markdown without running any of these yourself? [Run on Apify](https://apify.com/prometheus-maker/pdf-document-to-markdown?fpr=ntnb5t) (PDF, Word, PowerPoint, Excel to Markdown). Apify links are referral links.
+
 Every day a GitHub Actions job checks PyPI. When a library on the board has a new release, it runs that release over
 the same pinned set of odd real-world files (Mozilla pdf.js's test PDFs, Apache POI's Word/Excel/PowerPoint test
 files) with [corpusdiff](https://github.com/prometheus-maker/corpusdiff), saves the per-file results in
