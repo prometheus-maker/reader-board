@@ -45,12 +45,12 @@
    "blob": "https://github.com/mozilla/pdf.js/blob/{commit}/test/pdfs/{path}",
    "title": "PDF",
    "yours": {
-    "url": "https://apify.com/prometheus-maker/pdf-parser-picker",
+    "url": "https://apify.com/prometheus-maker/pdf-parser-picker?fpr=ntnb5t",
     "name": "PDF Parser Picker",
     "text": "These are my test files. To run the same comparison on yours, PDF Parser Picker sends your PDFs through pypdf, pypdfium2, pdfplumber, pdfminer.six and markitdown and ranks them by how much readable text each gets out."
    },
    "hosted": {
-    "url": "https://apify.com/prometheus-maker/pdf-document-to-markdown",
+    "url": "https://apify.com/prometheus-maker/pdf-document-to-markdown?fpr=ntnb5t",
     "name": "PDF & Document to Markdown",
     "uses": "pdfplumber and pypdfium2 for PDFs, markitdown for Office files"
    }
@@ -83,7 +83,7 @@
    "mem_mb": 6000,
    "question": "Which Python tool turns the most kinds of documents into text for AI (RAG)?",
    "hosted": {
-    "url": "https://apify.com/prometheus-maker/pdf-document-to-markdown",
+    "url": "https://apify.com/prometheus-maker/pdf-document-to-markdown?fpr=ntnb5t",
     "name": "PDF & Document to Markdown",
     "uses": "pdfplumber and pypdfium2 for PDFs, markitdown for Office files"
    }
@@ -102,7 +102,7 @@
    "vs_question": "which OCR engine reads more words correctly?",
    "warmup": "board/warmup.png",
    "hosted": {
-    "url": "https://apify.com/prometheus-maker/image-to-text-ocr",
+    "url": "https://apify.com/prometheus-maker/image-to-text-ocr?fpr=ntnb5t",
     "name": "Image & Scanned PDF to Text OCR",
     "uses": "RapidOCR for photos and Tesseract for scans, the split this table supports"
    }
@@ -130,7 +130,7 @@
     "head": "word error rate"
    },
    "hosted": {
-    "url": "https://apify.com/prometheus-maker/audio-video-transcriber",
+    "url": "https://apify.com/prometheus-maker/audio-video-transcriber?fpr=ntnb5t",
     "name": "Audio & Video Transcriber",
     "uses": "faster-whisper"
    },

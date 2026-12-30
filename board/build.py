@@ -342,7 +342,7 @@ def yours(fcfg):
         return ""
     return (f'<a class="try" href="{esc(y["url"])}" target="_blank" rel="noopener"><span class="ic">🔬</span><span>'
             f'<small>Your files are not my files</small><b>{esc(y["name"])} →</b><span>{esc(y["text"])} '
-            f'Runs on Apify, small fee per file. (My tool; the rankings on this page come only from the measurements.)</span></span></a>')
+            f'Runs on Apify, small fee per file. Apify links are referral links. (My tool; the rankings on this page come only from the measurements.)</span></span></a>')
 
 
 def hosted(fcfg):
@@ -353,7 +353,7 @@ def hosted(fcfg):
     return (f'<p class="mut" style="border-left:3px solid var(--line);padding:2px 10px">Don\'t want to run it yourself? '
             f'I also run <a href="{esc(h["url"])}" target="_blank" rel="noopener">{esc(h["name"])}</a> as a pay-per-use '
             f'API on Apify (it uses {esc(h["uses"])}). Disclosure: that tool is mine; the rankings above come only from '
-            f'the measurements.</p>')
+            f'the measurements. Apify links are referral links.</p>')
 
 
 def lib_model(fmt, lib):
